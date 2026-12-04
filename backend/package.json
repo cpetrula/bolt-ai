@@ -18,7 +18,7 @@
     "twilio": "^4.20.0",
     "openai": "^4.24.1",
     "@supabase/supabase-js": "^2.39.3",
-    "resend": "^3.0.0",
+    "resend": "^6.41.0",
     "@sendgrid/mail": "^8.1.0",
     "dotenv": "^16.3.1",
     "cors": "^2.8.5",
